@@ -26,11 +26,8 @@ Messenger — Клиент-серверный мессенджер на C и Rea
 * История загружается при входе в чат
 * Системные сообщения (создал/покинул группу) сохраняются
 
-<html>
-<body>
-<!--StartFragment-->
+
 Компонент | Технология
--- | --
 Сервер | C11 (gcc), POSIX-сокеты, pthread
 WebSocket | libwebsockets
 База данных | PostgreSQL 16 (libpq)
@@ -39,9 +36,7 @@ WebSocket | libwebsockets
 Клиент (консоль) | C (POSIX-сокеты, pthread)
 HTTP-сервер файлов | Node.js (встроенный http)
 Сборка | Make
-ОС | Ubuntu 24.04 LTS, Windows 10/11
+ОС | Ubuntu 24.04 LTS
 
-<!--EndFragment-->
-</body>
-</html>
+
 
