@@ -26,17 +26,16 @@ Messenger — Клиент-серверный мессенджер на C и Rea
 * История загружается при входе в чат
 * Системные сообщения (создал/покинул группу) сохраняются
 
-
 Компонент |Технология
-Сервер | C11 (gcc), POSIX-сокеты, pthread
-WebSocket | libwebsockets
-База данных | PostgreSQL 16 (libpq)
-Шифрование | OpenSSL (AES-256-CBC, SHA-256)
-Клиент (веб) | React 18, JavaScript
-Клиент (консоль) | C (POSIX-сокеты, pthread)
-HTTP-сервер файлов | Node.js (встроенный http)
-Сборка | Make
-ОС | Ubuntu 24.04 LTS
+* Сервер | C11 (gcc), POSIX-сокеты, pthread
+* WebSocket | libwebsockets
+* База данных | PostgreSQL 16 (libpq)
+* Шифрование | OpenSSL (AES-256-CBC, SHA-256)
+* Клиент (веб) | React 18, JavaScript
+* Клиент (консоль) | C (POSIX-сокеты, pthread)
+* HTTP-сервер файлов | Node.js (встроенный http)
+* Сборка | Make
+* ОС | Ubuntu 24.04 LTS
 
 
 
